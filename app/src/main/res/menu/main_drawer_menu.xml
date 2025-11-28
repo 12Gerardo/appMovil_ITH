@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_inicio"
+            android:icon="@android:drawable/ic_menu_compass"
+            android:title="Inicio" />
+        <item
+            android:id="@+id/nav_productos"
+            android:icon="@android:drawable/ic_menu_gallery"
+            android:title="Productos" />
+        <item
+            android:id="@+id/nav_carrito"
+            android:icon="@android:drawable/ic_menu_send"
+            android:title="Mi Carrito" />
+        <item
+            android:id="@+id/nav_perfil"
+            android:icon="@android:drawable/ic_menu_my_calendar"
+            android:title="Mi Perfil" />
+        <item
+            android:id="@+id/nav_accesibilidad"
+            android:icon="@android:drawable/ic_menu_preferences"
+            android:title="Accesibilidad" />
+        <item
+            android:id="@+id/nav_opciones"
+            android:icon="@android:drawable/ic_menu_manage"
+            android:title="Opciones" />
+    </group>
+</menu>
