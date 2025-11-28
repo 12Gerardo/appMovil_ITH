@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_dashboard"
+            android:icon="@android:drawable/ic_menu_rotate"
+            android:title="Dashboard" />
+
+        <item
+            android:id="@+id/nav_gestion_productos"
+            android:icon="@android:drawable/ic_menu_agenda"
+            android:title="Gestión Productos" />
+
+        <item
+            android:id="@+id/nav_gestion_categorias"
+            android:icon="@android:drawable/ic_menu_sort_by_size"
+            android:title="Gestión Categorías" />
+
+        <item
+            android:id="@+id/nav_gestion_inventario"
+
+            android:title="Gestión Inventario" />
+
+        <item
+            android:id="@+id/nav_gestion_proveedores"
+            android:icon="@android:drawable/ic_menu_my_calendar"
+            android:title="Gestión Proveedores" />
+
+        <item
+            android:id="@+id/nav_gestion_usuarios"
+            android:icon="@android:drawable/ic_menu_myplaces"
+            android:title="Gestión Usuarios" />
+    </group>
+
+    <item android:title="Sistema">
+        <menu>
+            <item
+                android:id="@+id/nav_cerrar_sesion"
+                android:icon="@android:drawable/ic_lock_power_off"
+                android:title="Cerrar Sesión" />
+        </menu>
+    </item>
+</menu>

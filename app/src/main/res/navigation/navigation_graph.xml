@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/inicioFragment">
+
+    <fragment
+        android:id="@+id/inicioFragment"
+        android:name="com.example.appmovil.Vistas.InicioFragment"
+        android:label="Inicio">
+
+        <action
+            android:id="@+id/action_inicioFragment_to_menuFragment"
+            app:destination="@id/menuFragment" />
+
+        <action
+            android:id="@+id/action_inicioFragment_to_productosFragment"
+            app:destination="@id/productosFragment" />
+
+        <action
+            android:id="@+id/action_inicioFragment_to_bebidasFragment"
+            app:destination="@id/bebidasFragment" />
+
+        <action
+            android:id="@+id/action_inicioFragment_to_carritoFragment"
+            app:destination="@id/carritoFragment" />
+    </fragment>
+
+    <!-- DESTINOS COMPLETOS -->
+    <fragment
+        android:id="@+id/menuFragment"
+        android:name="com.example.appmovil.Vistas.MenuFragment"
+        android:label="Menú" />
+
+    <fragment
+        android:id="@+id/productosFragment"
+        android:name="com.example.appmovil.Vistas.ProductosFragment"
+        android:label="Productos" />
+
+    <fragment
+        android:id="@+id/bebidasFragment"
+        android:name="com.example.appmovil.Vistas.BebidasFragment"
+        android:label="Bebidas" />
+
+    <fragment
+        android:id="@+id/carritoFragment"
+        android:name="com.example.appmovil.Vistas.CarritoFragment"
+        android:label="Carrito" />
+
+    <fragment
+        android:id="@+id/perfilFragment"
+        android:name="com.example.appmovil.Vistas.PerfilFragment"
+        android:label="Perfil" />
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.example.appmovil.Vistas.LoginFragment"
+        android:label="Login" />
+
+    <fragment
+        android:id="@+id/opcionesFragment"
+        android:name="com.example.appmovil.Vistas.OpcionesFragment"
+        android:label="Opciones" />
+    <fragment
+        android:id="@+id/accesibilidadFragment"
+        android:name="com.example.appmovil.Vistas.AccesibilidadFragment"
+        android:label="Accesibilidad" />
+</navigation>

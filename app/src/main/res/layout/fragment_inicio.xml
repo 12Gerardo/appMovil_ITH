@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F8F8"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- TÍTULO BIENVENIDA -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="¡Bienvenido a la Cafetería ITH!"
+            android:textColor="#0B265C"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tu lugar favorito para disfrutar comida deliciosa en el campus"
+            android:textColor="#666666"
+            android:textSize="16sp"
+            android:gravity="center"
+            android:layout_marginBottom="32dp" />
+
+        <!-- BOTONES DE ACCIÓN -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <Button
+                android:id="@+id/btn_comidas"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="🍽️ Ver Comidas"
+                android:textSize="18sp"
+                android:backgroundTint="#0B265C"
+                android:textColor="#FFFFFF"
+                android:layout_marginBottom="12dp" />
+
+            <Button
+                android:id="@+id/btn_productos"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="🥪 Ver Productos"
+                android:textSize="18sp"
+                android:backgroundTint="#0B265C"
+                android:textColor="#FFFFFF"
+                android:layout_marginBottom="12dp" />
+
+            <Button
+                android:id="@+id/btn_bebidas"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="🥤 Ver Bebidas"
+                android:textSize="18sp"
+                android:backgroundTint="#0B265C"
+                android:textColor="#FFFFFF"
+                android:layout_marginBottom="12dp" />
+
+            <Button
+                android:id="@+id/btn_carrito"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="🛒 Mi Carrito"
+                android:textSize="18sp"
+                android:backgroundTint="#28a745"
+                android:textColor="#FFFFFF" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
