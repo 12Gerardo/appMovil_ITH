@@ -9,7 +9,11 @@
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:fullBackupContent="@xml/backup_rules"
+<<<<<<< HEAD
         android:usesCleartextTraffic="true"
+=======
+
+>>>>>>> 218c30587a8796e917c7662cff8392c1298ea632
         android:label="@string/app_name"
         android:theme="@style/Theme.AppMovil"
         tools:targetApi="31">

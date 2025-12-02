@@ -9,6 +9,7 @@ import retrofit2.http.POST
 
 interface ApiService {
 
+<<<<<<< HEAD
     // ==========================================
     // ZONA DE AUTENTICACIÓN Y REGISTRO (Actualizado)
     // ==========================================
@@ -77,3 +78,37 @@ interface ApiService {
         @Field("id_producto") id: Int
     ): Call<RespuestaRegistro>
 }
+=======
+    // ✅ ENDPOINTS EXISTENTES (ya funcionan)
+    @FormUrlEncoded
+    @POST("login.php")
+    fun login(
+        @Field("alias") alias: String,
+        @Field("contrasena") contrasena: String
+    ): Call<RespuestaLogin>
+
+    @GET("productos.php")
+    fun obtenerProductos(): Call<RespuestaProductos>
+
+    @FormUrlEncoded
+    @POST("registro_pedido.php")
+    fun registrarPedido(
+        @Field("id_usuario") idUsuario: Int,
+        @Field("productos") productos: String,
+        @Field("total") total: Double,
+        @Field("metodo_pago") metodoPago: String,
+        @Field("tipo_entrega") tipoEntrega: String
+    ): Call<RespuestaRegistro>
+
+    // ✅ NUEVOS ENDPOINTS (mismo estilo)
+    @GET("categorias.php")
+    fun obtenerCategorias(): Call<RespuestaCategorias>
+
+    @GET("proveedores.php")
+    fun obtenerProveedores(): Call<RespuestaProveedores>
+
+    @GET("dashboard_estadisticas.php")
+    fun obtenerEstadisticasDashboard(): Call<RespuestaDashboard>
+
+}
+>>>>>>> 218c30587a8796e917c7662cff8392c1298ea632

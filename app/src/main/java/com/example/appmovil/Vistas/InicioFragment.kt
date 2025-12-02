@@ -5,9 +5,14 @@ import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import android.widget.Button
+<<<<<<< HEAD
 import android.widget.Toast
 import androidx.fragment.app.Fragment
 import com.example.appmovil.MainActivity // Importamos el Main
+=======
+import androidx.fragment.app.Fragment
+import androidx.navigation.fragment.findNavController
+>>>>>>> 218c30587a8796e917c7662cff8392c1298ea632
 import com.example.appmovil.R
 
 class InicioFragment : Fragment() {
@@ -22,12 +27,16 @@ class InicioFragment : Fragment() {
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
 
+<<<<<<< HEAD
         // Referencias a los botones del XML
+=======
+>>>>>>> 218c30587a8796e917c7662cff8392c1298ea632
         val btnComidas = view.findViewById<Button>(R.id.btn_comidas)
         val btnProductos = view.findViewById<Button>(R.id.btn_productos)
         val btnBebidas = view.findViewById<Button>(R.id.btn_bebidas)
         val btnCarrito = view.findViewById<Button>(R.id.btn_carrito)
 
+<<<<<<< HEAD
         // Obtenemos referencia al MainActivity para navegar
         val mainActivity = activity as? MainActivity
 
@@ -61,6 +70,22 @@ class InicioFragment : Fragment() {
         // Lleva a la pantalla de resumen de compra
         btnCarrito.setOnClickListener {
             mainActivity.cambiarPantalla(CarritoFragment(), R.id.nav_carrito)
+=======
+        btnComidas.setOnClickListener {
+            findNavController().navigate(R.id.menuFragment)
+        }
+
+        btnProductos.setOnClickListener {
+            findNavController().navigate(R.id.productosFragment)
+        }
+
+        btnBebidas.setOnClickListener {
+            findNavController().navigate(R.id.bebidasFragment)
+        }
+
+        btnCarrito.setOnClickListener {
+            findNavController().navigate(R.id.carritoFragment)
+>>>>>>> 218c30587a8796e917c7662cff8392c1298ea632
         }
     }
 }

@@ -3,6 +3,7 @@ package com.example.appmovil.contratos
 import com.example.appmovil.modelos.RespuestaLogin
 
 interface ContratoLogin {
+<<<<<<< HEAD
 
     interface Vista {
         fun mostrarLoginExitoso(respuesta: RespuestaLogin)
@@ -18,6 +19,17 @@ interface ContratoLogin {
     }
 
     // ✅ ESTO FALTABA PARA QUE LoginModelo NO MARQUE ERROR
+=======
+    interface Vista {
+        fun mostrarLoginExitoso(usuario: RespuestaLogin)
+        fun mostrarErrorLogin(mensaje: String)
+    }
+
+    interface Presentador {
+        fun login(alias: String, contrasena: String)
+    }
+
+>>>>>>> 218c30587a8796e917c7662cff8392c1298ea632
     interface Modelo {
         fun loginUsuario(alias: String, contrasena: String, callback: (RespuestaLogin?) -> Unit)
     }

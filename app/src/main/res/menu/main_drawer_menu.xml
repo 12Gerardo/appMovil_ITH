@@ -1,31 +1,48 @@
 <?xml version="1.0" encoding="utf-8"?>
 <menu xmlns:android="http://schemas.android.com/apk/res/android">
+<<<<<<< HEAD
 
+=======
+>>>>>>> 218c30587a8796e917c7662cff8392c1298ea632
     <group android:checkableBehavior="single">
         <item
             android:id="@+id/nav_inicio"
             android:icon="@android:drawable/ic_menu_compass"
             android:title="Inicio" />
+<<<<<<< HEAD
 
         <item
             android:id="@+id/nav_productos"
             android:icon="@android:drawable/ic_menu_gallery"
             android:title="Menú Completo" />
 
+=======
+        <item
+            android:id="@+id/nav_productos"
+            android:icon="@android:drawable/ic_menu_gallery"
+            android:title="Productos" />
+>>>>>>> 218c30587a8796e917c7662cff8392c1298ea632
         <item
             android:id="@+id/nav_carrito"
             android:icon="@android:drawable/ic_menu_send"
             android:title="Mi Carrito" />
+<<<<<<< HEAD
 
+=======
+>>>>>>> 218c30587a8796e917c7662cff8392c1298ea632
         <item
             android:id="@+id/nav_perfil"
             android:icon="@android:drawable/ic_menu_my_calendar"
             android:title="Mi Perfil" />
+<<<<<<< HEAD
 
+=======
+>>>>>>> 218c30587a8796e917c7662cff8392c1298ea632
         <item
             android:id="@+id/nav_accesibilidad"
             android:icon="@android:drawable/ic_menu_preferences"
             android:title="Accesibilidad" />
+<<<<<<< HEAD
     </group>
 
     <item android:title="Cuenta">
@@ -41,4 +58,11 @@
                 android:title="Cerrar Sesión" />
         </menu>
     </item>
+=======
+        <item
+            android:id="@+id/nav_opciones"
+            android:icon="@android:drawable/ic_menu_manage"
+            android:title="Opciones" />
+    </group>
+>>>>>>> 218c30587a8796e917c7662cff8392c1298ea632
 </menu>

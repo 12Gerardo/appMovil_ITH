@@ -14,7 +14,11 @@
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+<<<<<<< HEAD
             android:text=" GESTION DE INVENTARIOS"
+=======
+            android:text="# GESTION DE INVENTARIOS"
+>>>>>>> 218c30587a8796e917c7662cff8392c1298ea632
             android:textColor="#0B265C"
             android:textSize="24sp"
             android:textStyle="bold"
@@ -24,7 +28,11 @@
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+<<<<<<< HEAD
             android:text=" Gestión de Inventario"
+=======
+            android:text="## Gestión de Inventario"
+>>>>>>> 218c30587a8796e917c7662cff8392c1298ea632
             android:textColor="#0B265C"
             android:textSize="20sp"
             android:textStyle="bold"
@@ -43,7 +51,10 @@
                 android:layout_height="wrap_content"
                 android:orientation="horizontal"
                 android:padding="16dp"
+<<<<<<< HEAD
                 android:background="#4783fc"
+=======
+>>>>>>> 218c30587a8796e917c7662cff8392c1298ea632
                 android:gravity="center_vertical">
 
                 <ImageView
@@ -72,7 +83,11 @@
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:text="administrador"
+<<<<<<< HEAD
                         android:textColor="#141414"
+=======
+                        android:textColor="#666666"
+>>>>>>> 218c30587a8796e917c7662cff8392c1298ea632
                         android:textSize="14sp" />
                 </LinearLayout>
             </LinearLayout>
@@ -318,7 +333,11 @@
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+<<<<<<< HEAD
             android:text=" Historial de Movimientos"
+=======
+            android:text="### Historial de Movimientos"
+>>>>>>> 218c30587a8796e917c7662cff8392c1298ea632
             android:textColor="#0B265C"
             android:textSize="16sp"
             android:textStyle="bold"

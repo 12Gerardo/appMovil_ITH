@@ -1,5 +1,8 @@
 <resources>
     <string name="app_name">appMovil</string>
+<<<<<<< HEAD
     <string name="navigation_drawer_open">Abrir menú de navegación</string>
     <string name="navigation_drawer_close">Cerrar menú de navegación</string>
+=======
+>>>>>>> 218c30587a8796e917c7662cff8392c1298ea632
 </resources>

@@ -1,5 +1,6 @@
 package com.example.appmovil.modelos
 
+<<<<<<< HEAD
 // ✅ ESTA ES LA LÍNEA QUE TE FALTABA PARA QUE NO SALGA ERROR:
 import com.google.gson.annotations.SerializedName
 
@@ -30,4 +31,16 @@ data class Producto(
     val estado: Int?
 
 
+=======
+data class Producto(
+    val id_producto: Int,
+    val nombre: String,
+    val descripcion: String?,
+    val precio_venta: Double,  // ← importante: precio_venta, no solo "precio"
+    val stock: Int,
+    val imagen_url: String?,
+    val disponible: String,    // ← "si" o "no"
+    val id_categoria: Int,
+    val categoria_nombre: String?
+>>>>>>> 218c30587a8796e917c7662cff8392c1298ea632
 )

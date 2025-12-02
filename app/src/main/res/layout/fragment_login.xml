@@ -13,10 +13,18 @@
         android:orientation="vertical"
         android:gravity="center">
 
+<<<<<<< HEAD
+=======
+        <!-- ESPACIO SUPERIOR -->
+>>>>>>> 218c30587a8796e917c7662cff8392c1298ea632
         <View
             android:layout_width="match_parent"
             android:layout_height="40dp" />
 
+<<<<<<< HEAD
+=======
+        <!-- LOGO -->
+>>>>>>> 218c30587a8796e917c7662cff8392c1298ea632
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -43,6 +51,30 @@
                 android:textStyle="bold" />
         </LinearLayout>
 
+<<<<<<< HEAD
+=======
+        <!-- TÍTULO -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Iniciar Sesión"
+            android:textColor="#0B265C"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ingresa a tu cuenta para continuar"
+            android:textColor="#666666"
+            android:textSize="16sp"
+            android:gravity="center"
+            android:layout_marginBottom="32dp" />
+
+        <!-- FORMULARIO DE LOGIN -->
+>>>>>>> 218c30587a8796e917c7662cff8392c1298ea632
         <androidx.cardview.widget.CardView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -54,6 +86,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:orientation="vertical"
+<<<<<<< HEAD
                 android:background="#4783fc"
                 android:padding="24dp">
 
@@ -65,26 +98,72 @@
                     android:textSize="24sp"
                     android:textStyle="bold"
                     android:layout_marginBottom="24dp" />
+=======
+                android:padding="24dp">
+
+                <!-- CORREO ELECTRÓNICO -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Correo electrónico"
+                    android:textColor="#0B265C"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="8dp" />
+>>>>>>> 218c30587a8796e917c7662cff8392c1298ea632
 
                 <com.google.android.material.textfield.TextInputLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginBottom="16dp"
+<<<<<<< HEAD
                     android:hint="Correo o Usuario"
+=======
+                    app:boxCornerRadiusBottomEnd="8dp"
+                    app:boxCornerRadiusBottomStart="8dp"
+                    app:boxCornerRadiusTopEnd="8dp"
+                    app:boxCornerRadiusTopStart="8dp"
+>>>>>>> 218c30587a8796e917c7662cff8392c1298ea632
                     app:boxStrokeColor="#0B265C">
 
                     <com.google.android.material.textfield.TextInputEditText
                         android:id="@+id/et_email_login"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
+<<<<<<< HEAD
                         android:inputType="textEmailAddress" />
                 </com.google.android.material.textfield.TextInputLayout>
 
+=======
+                        android:hint="ejemplo@ith.edu.mx"
+                        android:inputType="textEmailAddress"
+                        android:padding="16dp"
+                        android:textSize="16sp" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- CONTRASEÑA -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Contraseña"
+                    android:textColor="#0B265C"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="8dp" />
+
+>>>>>>> 218c30587a8796e917c7662cff8392c1298ea632
                 <com.google.android.material.textfield.TextInputLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginBottom="24dp"
+<<<<<<< HEAD
                     android:hint="Contraseña"
+=======
+                    app:boxCornerRadiusBottomEnd="8dp"
+                    app:boxCornerRadiusBottomStart="8dp"
+                    app:boxCornerRadiusTopEnd="8dp"
+                    app:boxCornerRadiusTopStart="8dp"
+>>>>>>> 218c30587a8796e917c7662cff8392c1298ea632
                     app:boxStrokeColor="#0B265C"
                     app:passwordToggleEnabled="true">
 
@@ -92,13 +171,24 @@
                         android:id="@+id/et_password_login"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
+<<<<<<< HEAD
                         android:inputType="textPassword" />
                 </com.google.android.material.textfield.TextInputLayout>
 
+=======
+                        android:hint="Ingresa tu contraseña"
+                        android:inputType="textPassword"
+                        android:padding="16dp"
+                        android:textSize="16sp" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- BOTÓN INICIAR SESIÓN -->
+>>>>>>> 218c30587a8796e917c7662cff8392c1298ea632
                 <Button
                     android:id="@+id/btn_login"
                     android:layout_width="match_parent"
                     android:layout_height="55dp"
+<<<<<<< HEAD
                     android:text="INGRESAR"
                     android:textSize="16sp"
                     android:textStyle="bold"
@@ -117,6 +207,92 @@
                     android:padding="12dp"
                     android:layout_marginTop="8dp"/>
 
+=======
+                    android:text="Iniciar Sesión"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:backgroundTint="#0B265C"
+                    android:textColor="#FFFFFF"
+                    android:layout_marginBottom="16dp" />
+
+                <!-- OLVIDÉ MI CONTRASEÑA -->
+                <TextView
+                    android:id="@+id/tv_olvide_password"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="¿Olvidaste tu contraseña?"
+                    android:textColor="#0B265C"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:gravity="center"
+                    android:padding="12dp" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- REGISTRARSE -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="32dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="¿No tienes cuenta?"
+                android:textColor="#666666"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/tv_registrarse"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text=" Regístrate"
+                android:textColor="#0B265C"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:paddingStart="4dp" />
+        </LinearLayout>
+
+        <!-- INFORMACIÓN ADICIONAL -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp"
+            android:backgroundTint="#E8F5E8">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="💡 Información importante"
+                    android:textColor="#0B265C"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="8dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• Usa tu correo institucional @ith.edu.mx"
+                    android:textColor="#666666"
+                    android:textSize="12sp"
+                    android:layout_marginBottom="4dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• Tu número de control es tu usuario"
+                    android:textColor="#666666"
+                    android:textSize="12sp" />
+>>>>>>> 218c30587a8796e917c7662cff8392c1298ea632
             </LinearLayout>
         </androidx.cardview.widget.CardView>
 

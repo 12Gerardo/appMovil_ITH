@@ -5,12 +5,17 @@
     android:layout_height="wrap_content"
     android:layout_margin="8dp"
     app:cardCornerRadius="12dp"
+<<<<<<< HEAD
     app:cardElevation="4dp"
     android:backgroundTint="#FFFFFF">
+=======
+    app:cardElevation="4dp">
+>>>>>>> 218c30587a8796e917c7662cff8392c1298ea632
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+<<<<<<< HEAD
         android:orientation="vertical">
 
         <LinearLayout
@@ -93,3 +98,64 @@
 
     </LinearLayout>
 </androidx.cardview.widget.CardView>
+=======
+        android:orientation="horizontal"
+        android:padding="12dp">
+
+        <ImageView
+            android:id="@+id/img_producto"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:scaleType="centerCrop"
+            android:background="#DDDDDD"
+            android:contentDescription="Imagen del producto" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:layout_marginStart="12dp">
+
+            <TextView
+                android:id="@+id/tv_nombre_producto"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Nombre"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#0B265C" />
+
+            <TextView
+                android:id="@+id/tv_descripcion_producto"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Descripción"
+                android:textSize="14sp"
+                android:textColor="#666666"
+                android:layout_marginTop="4dp" />
+
+            <TextView
+                android:id="@+id/tv_precio_producto"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="$0.00"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#0B265C"
+                android:layout_marginTop="6dp" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btn_agregar_carrito"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:text="🛒"
+            android:backgroundTint="#28a745"
+            android:textColor="#FFFFFF"
+            android:layout_gravity="center_vertical" />
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>
+>>>>>>> 218c30587a8796e917c7662cff8392c1298ea632

@@ -43,14 +43,21 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:orientation="vertical"
+<<<<<<< HEAD
                 android:background="#4783fc"
+=======
+>>>>>>> 218c30587a8796e917c7662cff8392c1298ea632
                 android:padding="20dp">
 
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:text="📏 Tamaño del Texto"
+<<<<<<< HEAD
                     android:textColor="#edf1f7"
+=======
+                    android:textColor="#0B265C"
+>>>>>>> 218c30587a8796e917c7662cff8392c1298ea632
                     android:textSize="18sp"
                     android:textStyle="bold"
                     android:layout_marginBottom="8dp" />
@@ -59,7 +66,11 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:text="Ajusta el tamaño de la letra para mayor comodidad"
+<<<<<<< HEAD
                     android:textColor="#0a0a0a"
+=======
+                    android:textColor="#666666"
+>>>>>>> 218c30587a8796e917c7662cff8392c1298ea632
                     android:textSize="14sp"
                     android:layout_marginBottom="16dp" />
 
@@ -81,28 +92,44 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="Pequeño"
+<<<<<<< HEAD
                         android:textColor="#0a0a0a"
+=======
+                        android:textColor="#666666"
+>>>>>>> 218c30587a8796e917c7662cff8392c1298ea632
                         android:textSize="12sp" />
 
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="Normal"
+<<<<<<< HEAD
                         android:textColor="#0a0a0a"
+=======
+                        android:textColor="#666666"
+>>>>>>> 218c30587a8796e917c7662cff8392c1298ea632
                         android:textSize="12sp" />
 
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="Grande"
+<<<<<<< HEAD
                         android:textColor="#0a0a0a"
+=======
+                        android:textColor="#666666"
+>>>>>>> 218c30587a8796e917c7662cff8392c1298ea632
                         android:textSize="12sp" />
 
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="Muy Grande"
+<<<<<<< HEAD
                         android:textColor="#0a0a0a"
+=======
+                        android:textColor="#666666"
+>>>>>>> 218c30587a8796e917c7662cff8392c1298ea632
                         android:textSize="12sp" />
                 </LinearLayout>
             </LinearLayout>
@@ -120,14 +147,21 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:orientation="vertical"
+<<<<<<< HEAD
                 android:background="#4783fc"
+=======
+>>>>>>> 218c30587a8796e917c7662cff8392c1298ea632
                 android:padding="20dp">
 
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:text="🎨 Modo de Contraste"
+<<<<<<< HEAD
                     android:textColor="#edf1f7"
+=======
+                    android:textColor="#0B265C"
+>>>>>>> 218c30587a8796e917c7662cff8392c1298ea632
                     android:textSize="18sp"
                     android:textStyle="bold"
                     android:layout_marginBottom="8dp" />
@@ -136,7 +170,11 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:text="Aumenta el contraste para mejor visibilidad"
+<<<<<<< HEAD
                     android:textColor="#0a0a0a"
+=======
+                    android:textColor="#666666"
+>>>>>>> 218c30587a8796e917c7662cff8392c1298ea632
                     android:textSize="14sp"
                     android:layout_marginBottom="16dp" />
 
@@ -193,14 +231,21 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:orientation="vertical"
+<<<<<<< HEAD
                 android:background="#4783fc"
+=======
+>>>>>>> 218c30587a8796e917c7662cff8392c1298ea632
                 android:padding="20dp">
 
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:text="🌙 Modo Oscuro"
+<<<<<<< HEAD
                     android:textColor="#edf1f7"
+=======
+                    android:textColor="#0B265C"
+>>>>>>> 218c30587a8796e917c7662cff8392c1298ea632
                     android:textSize="18sp"
                     android:textStyle="bold"
                     android:layout_marginBottom="8dp" />
@@ -209,7 +254,11 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:text="Reduce el brillo de la pantalla"
+<<<<<<< HEAD
                     android:textColor="#0a0a0a"
+=======
+                    android:textColor="#666666"
+>>>>>>> 218c30587a8796e917c7662cff8392c1298ea632
                     android:textSize="14sp"
                     android:layout_marginBottom="16dp" />
 
@@ -248,14 +297,21 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:orientation="vertical"
+<<<<<<< HEAD
                 android:background="#4783fc"
+=======
+>>>>>>> 218c30587a8796e917c7662cff8392c1298ea632
                 android:padding="20dp">
 
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:text="🔤 Tipo de Fuente"
+<<<<<<< HEAD
                     android:textColor="#edf1f7"
+=======
+                    android:textColor="#0B265C"
+>>>>>>> 218c30587a8796e917c7662cff8392c1298ea632
                     android:textSize="18sp"
                     android:textStyle="bold"
                     android:layout_marginBottom="8dp" />
@@ -264,7 +320,11 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:text="Cambia la fuente para mejor lectura"
+<<<<<<< HEAD
                     android:textColor="#0a0a0a"
+=======
+                    android:textColor="#666666"
+>>>>>>> 218c30587a8796e917c7662cff8392c1298ea632
                     android:textSize="14sp"
                     android:layout_marginBottom="16dp" />
 
